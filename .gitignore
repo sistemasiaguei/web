@@ -1,0 +1,6 @@
+# archivos que no van al repositorio
+*.zip
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*
